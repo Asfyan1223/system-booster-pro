@@ -1,0 +1,32 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  
+  <Package Name="System Booster Pro" Manufacturer="Muhammad Asfyan Zafar" Version="1.0.0.0" UpgradeCode="11111111-2222-3333-4444-555555555555">
+    <MajorUpgrade DowngradeErrorMessage="A newer version is already installed." />
+    
+    <Feature Id="Main">
+      <ComponentGroupRef Id="AppComponents" />
+    </Feature>
+  </Package>
+
+  <Fragment>
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="System Booster Pro" />
+    </StandardDirectory>
+    <StandardDirectory Id="DesktopFolder" />
+  </Fragment>
+
+  <Fragment>
+    <ComponentGroup Id="AppComponents" Directory="INSTALLFOLDER">
+      <Component Id="MainExecutable" Guid="*">
+        
+        <File Id="SystemBoosterEXE" Source="bin\Release\net10.0-windows\win-x64\publish\SystemBoosterWPF.exe" KeyPath="yes">
+          
+          <Shortcut Id="DesktopShortcut" Directory="DesktopFolder" Name="System Booster Pro" WorkingDirectory="INSTALLFOLDER" Advertise="yes" />
+        
+        </File>
+
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+
+</Wix>

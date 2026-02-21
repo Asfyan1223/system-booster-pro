@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "/YeY8BlUWWM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asfyan\\Documents\\New folder\\SystemBoosterWPF\\SystemBoosterWPF.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asfyan\\.nuget\\packages\\livecharts.wpf.netcore3\\0.9.8\\livecharts.wpf.netcore3.0.9.8.nupkg.sha512",
+    "C:\\Users\\Asfyan\\.nuget\\packages\\system.data.datasetextensions\\4.5.0\\system.data.datasetextensions.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

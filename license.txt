@@ -1,0 +1,16 @@
+END USER LICENSE AGREEMENT (EULA)
+Software: System Booster Pro
+Developer: Muhammad Asfyan Zafar
+
+By installing and using System Booster Pro, you agree to the following terms:
+
+1. FREEWARE LICENSE
+This software is provided as freeware. You may use it freely on your personal computer. You may not sell, modify, or illegally distribute this software for profit.
+
+2. DISCLAIMER OF WARRANTY
+System Booster Pro interacts directly with Windows services, the registry, and system files to optimize performance. This software is provided "AS-IS", without warranty of any kind. 
+
+3. LIMITATION OF LIABILITY
+In no event shall the developer (Muhammad Asfyan Zafar) be held liable for any data loss, system instability, or damages arising from the use or inability to use this software. Please use the "Restore Default" profile if you experience any unexpected system behavior.
+
+By clicking "I Accept", you acknowledge that you use these performance tweaks at your own risk.
